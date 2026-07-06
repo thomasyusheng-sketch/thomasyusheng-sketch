@@ -8,7 +8,7 @@ This account is my digital warehouse: reusable AI skills, tools, and guides prod
 
 | Repo | What it is |
 |------|-----------|
-| [claude-skills](https://github.com/thomasyusheng-sketch/claude-skills) | Reusable Claude Code skills, one folder per skill (knowledge graphs, and more to come) |
+| [claude-skills](https://github.com/thomasyusheng-sketch/claude-skills) | Reusable Claude Code skills, one folder per skill (being populated with my own work) |
 
 ### 🛠️ Tools & Guides
 
