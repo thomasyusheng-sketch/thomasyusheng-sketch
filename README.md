@@ -14,6 +14,7 @@ This account is my digital warehouse: reusable AI skills, tools, and guides prod
 
 | Repo | What it is |
 |------|-----------|
+| [voice-input-tool](https://github.com/thomasyusheng-sketch/voice-input-tool) | Windows tray app for AI voice typing — hold a hotkey, speak, get polished text at your cursor. Bring your own API key; polish prompts are plain markdown files |
 | [claude-setup-guides](https://github.com/thomasyusheng-sketch/claude-setup-guides) | 6-part guide series (zh-TW): build a personal AI work system with Claude Code — MCP, Obsidian, connectors, GitHub CLI, layered-rules methodology |
 | [markitdown-mcp-guide](https://github.com/thomasyusheng-sketch/markitdown-mcp-guide) | Setup & usage guide for converting documents to Markdown via the markitdown MCP server |
 
