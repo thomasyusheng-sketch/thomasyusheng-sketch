@@ -9,6 +9,7 @@ This account is my digital warehouse: reusable AI skills, tools, and guides prod
 | Repo | What it is |
 |------|-----------|
 | [claude-skills](https://github.com/thomasyusheng-sketch/claude-skills) | Reusable Claude Code skills, one folder per skill (being populated with my own work) |
+| [ielts-writing-tutor](https://github.com/thomasyusheng-sketch/ielts-writing-tutor) | Marks IELTS Academic Writing like a real examiner — a six-step process that stops AI graders scoring too harshly, plus Task 1/2 templates and a ten-topic idea bank |
 
 ### 🛠️ Tools & Guides
 
